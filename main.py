@@ -17,5 +17,5 @@ with col1:
 with col2:
     if st.button("📑 Account Summary", use_container_width=True):
         subprocess.Popen(
-            r"D:\SUMMARY\Account_Count\Distinct\summary.bat", shell=True)
+            r"D:\SUMMARY\Account_Count\Distinct1\summary.bat", shell=True)
         st.success("✅ Account Summary started! Check the new window.")
